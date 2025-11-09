@@ -1,13 +1,34 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth transitions for theme and layout */
+* { transition: color .35s ease, background-color .35s ease, border-color .35s ease, transform .25s ease; }
+
+html, body, #root { height: 100%; }
+
+/* Primary dark gradient background */
+:root {
+  --bg-start: #071025;
+  --bg-mid: #07122b;
+  --bg-end: #071025;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+/* default (dark) */
+html { background: radial-gradient(circle at 10% 10%, rgba(14,30,60,0.8), rgba(4,8,15,1) 30%, #041224 100%); }
+
+.dark body { background: radial-gradient(circle at 10% 10%, rgba(6,11,23,0.95), rgba(8,12,20,1) 40%, #00060a 100%); color: #e6eef8; }
+
+/* make sections fill viewport and snap nicely */
+section { min-height: 100vh; display: flex; align-items: center; }
+
+/* heading sizes */
+h1 { font-weight: 800; }
+h2 { font-weight: 700; }
+
+/* small utility */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+
+a { text-decoration: none; }

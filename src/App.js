@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useEffect, useState } from "react";
+import Navbar from "./components/Navbar";
+import ParticleBackground from "./components/ParticleBackground";
+import Hero from "./pages/Hero";
+import About from "./pages/About";
+import Projects from "./pages/Projects";
+import Skills from "./pages/Skills";
+import Hobbies from "./pages/Hobbies";
+import Contact from "./pages/Contact";
+import Footer from "./components/Footer";
 
-function App() {
+export default function App() {
+  // no dark mode anymore — always light
+  const setDark = false;
+  const dark=false
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen font-sans bg-gray-50 dark:bg-[#0f172a] text-gray-900 dark:text-gray-100">
+      <ParticleBackground />
+      <Navbar />
+      <main className="relative z-10">
+        <Hero />
+        <About />
+        <Projects />
+        <Skills />
+        <Hobbies />
+        <Contact />
+        <Footer />
+      </main>
     </div>
   );
 }
-
-export default App;
