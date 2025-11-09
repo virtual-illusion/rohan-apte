@@ -11,8 +11,8 @@ import Footer from "./components/Footer";
 
 export default function App() {
   // no dark mode anymore — always light
-  const setDark = false;
-  const dark=false
+  //const setDark = false;
+  //const dark=false
 
   return (
     <div className="min-h-screen font-sans bg-gray-50 dark:bg-[#0f172a] text-gray-900 dark:text-gray-100">
